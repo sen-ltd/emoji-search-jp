@@ -1,0 +1,12 @@
+{
+  "name": "emoji-search-jp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Japanese-keyword emoji search. Curated ~80-emoji lexicon with natural-language tags ('わらう' → 😂, 'ぴえん' → 🥺) plus weighted prefix/substring matching.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8089"
+  },
+  "license": "MIT"
+}

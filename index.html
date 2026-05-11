@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>emoji-search-jp — 日本語キーワード絵文字検索</title>
+    <meta name="description" content="「わらう」「ぴえん」「ばんざい」と入れると絵文字を返す日本語検索。手書きで 107 個の絵文字に口語的な日本語タグを付けてある、ブラウザだけで動く約 200 行のツール。" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>emoji-search-jp</h1>
+        <p class="lede">
+          日本語で絵文字を探す。<strong>「わらう」「ぴえん」「ばんざい」「やった」</strong> のような
+          口語的な日本語キーワードでヒットするように <strong>107 個</strong> の絵文字に
+          手書きでタグを付けた。クリックでクリップボードにコピー。
+        </p>
+      </header>
+
+      <section class="search-section">
+        <div class="search-wrap">
+          <input
+            id="search"
+            type="search"
+            placeholder="例: わらう / ぴえん / ハート / 寿司 …"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+          />
+          <kbd class="hint" id="hint">/</kbd>
+        </div>
+        <div class="status-row">
+          <span id="result-count" class="result-count">107 件すべて表示中</span>
+          <span id="copied" class="copied" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div id="results" class="results"></div>
+      </section>
+
+      <footer>
+        <p>
+          純粋ロジック (<code>normalize</code> /
+          <code>tokenize</code> /
+          <code>scoreToken</code> /
+          <code>search</code>) は
+          <a href="https://github.com/sen-ltd/emoji-search-jp/blob/main/search.js">search.js</a>
+          に分離して 18 ケースの <code>node --test</code> でカバー。
+          タグは口語向けに手書き — CLDR の公式 ja annotations は搜索語としては堅すぎるため。
+        </p>
+        <p>
+          <a href="https://github.com/sen-ltd/emoji-search-jp">source</a> ·
+          built by <a href="https://sen.ltd">SEN LLC</a>
+        </p>
+      </footer>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
