@@ -65,3 +65,10 @@ npm test
 ## ライセンス
 
 MIT — see [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/emoji-search-jp/
+- 📝 dev.to: https://dev.to/sendotltd/searching-emojis-with-casual-japanese-keywords-why-unicode-cldrs-ja-annotations-arent-enough-53mk
+<!-- /sen-publish:links -->
