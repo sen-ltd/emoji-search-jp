@@ -70,5 +70,6 @@ MIT — see [LICENSE](./LICENSE).
 ## Links
 
 - 🌐 Demo: https://sen.ltd/portfolio/emoji-search-jp/
+- 📝 記事: https://qiita.com/sen-ltd/items/953da7ba3a2434658c87
 - 📝 dev.to: https://dev.to/sendotltd/searching-emojis-with-casual-japanese-keywords-why-unicode-cldrs-ja-annotations-arent-enough-53mk
 <!-- /sen-publish:links -->
